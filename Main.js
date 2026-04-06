@@ -1,5 +1,6 @@
 let index = 0;
-let slides = document.querySelector(".slides");
+let slides = document.getElementById("slides");
+const totalSlides = 3;
 
 function showSlide() {
     slides.style.transform = `translateX(-${index * 100}%)`;
@@ -7,17 +8,19 @@ function showSlide() {
 
 function nextSlide() {
     index++;
-    if(index > 2) index = 0;
+    if(index >= totalSlides) {
+        index = 0;
+    }
     showSlide();
 }
 
 function prevSlide() {
     index--;
-    if(index < 0) index = 2;
+    if(index < 0) {
+        index = totalSlides - 1;
+    }
     showSlide();
 }
 
 // Auto slide
-setInterval(() => {
-    nextSlide();
-}, 3000);
+setInterval(nextSlide, 3000);
