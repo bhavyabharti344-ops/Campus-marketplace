@@ -9,9 +9,8 @@
             font-family: Arial;
         }
 
-        /* Top Navbar */
+        
         .top-navbar{
-            /* background-color:#2874f0; */
             display:flex;
             align-items:center;
             padding:15px;
@@ -57,7 +56,9 @@
 
         .catogaries{
             display: flex;
-            justify-content: space-between;
+            margin-right: 50px;
+            margin-left: 50px;
+            align-items: center;
         }
         .slider {
             width: 80%;
