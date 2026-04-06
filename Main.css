@@ -1,1 +1,99 @@
+*{
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+}
+
+    body{
+            margin:0;
+            font-family: Arial;
+        }
+
+        /* Top Navbar */
+        .top-navbar{
+            /* background-color:#2874f0; */
+            display:flex;
+            align-items:center;
+            padding:15px;
+            justify-content: flex-start;
+        }
+
+        .top-navbar a{
+            padding-right: 20px;
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        .top-navbar img{
+            height:35px;
+        }
+
+        .search-bar {
+            margin-left: 10px;
+        }
+
+        .search-bar input {
+            border: 2px solid blue;  
+            border-radius: 10px;   
+            padding: 8px;
+            outline: none;
+        }
+
+        .search-bar input:focus {
+            border-color: blue;
+        }
+
+
+        .search-bar i {
+        position: absolute;
+        left: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: gray;
+        }
+
+
+        .catogaries{
+            display: flex;
+            justify-content: space-between;
+        }
+        .slider {
+            width: 80%;
+            height: 500px;
+            margin: auto;
+            overflow: hidden;
+            position: relative;
+            border-radius: 10px;
+        }
+
+        .slides {
+            display: flex;
+            width: 300%;
+            transition: transform 2s ease-in-out;
+            animation: slide 9s infinite;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .prev { left: 10px; }
+
+        .next { right: 10px; }
+
 
