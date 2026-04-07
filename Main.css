@@ -1,0 +1,314 @@
+*{
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+    body{
+            margin:0;
+            font-family: Arial;
+            overflow-x: hidden;
+        }
+
+        /* Top Navbar */
+        .top-navbar{
+            /* background-color:#2874f0; */
+            display:flex;
+            align-items:center;
+            padding:15px;
+            justify-content: flex-start;
+        }
+
+        .top-navbar a{
+            padding-right: 20px;
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        .top-navbar img{
+            height:35px;
+        }
+
+        .search-bar {
+            margin-left: 10px;
+        }
+
+        .search-bar input {
+            border: 2px solid blue;  
+            border-radius: 10px;   
+            padding: 8px;
+            outline: none;
+        }
+
+        .search-bar input:focus {
+            border-color: blue;
+        }
+
+
+        .search-bar i {
+        position: absolute;
+        left: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: gray;
+        }
+
+
+        .catogaries{
+            display: flex;
+            margin-right: 50px;
+            margin-left: 50px;
+            align-items: center;
+        }
+
+
+        /* 1. Main Slider Container */
+.slider {
+  width: 100%;           /* Poori width cover karne ke liye */
+  height: auto;          /* Image ki height ke hisaab se adjust hoga */
+  overflow: hidden;      /* Extra images ko hide karne ke liye */
+  position: relative;
+}
+
+/* 2. Moving Track */
+.slide-track {
+  display: flex;
+  width: 1100%;          /* 11 images hain, isliye 11 * 100% = 1100% */
+  animation: scroll-pause 38.5s infinite; /* (3s pause + 0.5s slide) * 11 images = 38.5s */
+}
+
+/* 3. Individual Slide */
+.slide {
+  width: 100%;           /* Track ka 1/11th part i.e., viewport ki poori width */
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;           /* Image ko container ki poori width pe stretch karega */
+  display: block;
+  object-fit: cover;     /* Image crop hokar fit ho jayegi bina stretch hue */
+}
+
+/* 4. Animation Logic (3s Pause + 0.5s Transition) */
+@keyframes scroll-pause {
+  /* Image 1 */
+  0%, 8.2%   { transform: translateX(0); }
+  
+  /* Slide to Image 2 */
+  9.1%, 17.3% { transform: translateX(-100%); }
+  
+  /* Slide to Image 3 */
+  18.2%, 26.4% { transform: translateX(-200%); }
+  
+  /* Slide to Image 4 */
+  27.3%, 35.5% { transform: translateX(-300%); }
+  
+  /* Slide to Image 5 */
+  36.4%, 44.6% { transform: translateX(-400%); }
+  
+  /* Slide to Image 6 */
+  45.5%, 53.7% { transform: translateX(-500%); }
+  
+  /* Slide to Image 7 */
+  54.6%, 62.8% { transform: translateX(-600%); }
+  
+  /* Slide to Image 8 */
+  63.7%, 71.9% { transform: translateX(-700%); }
+  
+  /* Slide to Image 9 */
+  72.8%, 81.0% { transform: translateX(-800%); }
+  
+  /* Slide to Image 10 */
+  81.9%, 90.1% { transform: translateX(-900%); }
+  
+  /* Slide to Image 11 */
+  91.0%, 99.2% { transform: translateX(-1000%); }
+  
+  /* Reset to Start */
+  100% { transform: translateX(0); }
+}
+
+.interactive{
+    margin-left: 20px;
+    width: calc(100% - 20px);
+    padding: 0;
+    min-height: 40vh;
+    background: linear-gradient(to bottom, #EBF4FF, #F3E8FF);
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+.all{
+    display: flex;
+    margin: 10px;
+    animation: continuous-scroll 20s linear infinite;
+}
+
+.all img {
+    border-radius: 10px; 
+}
+
+@keyframes continuous-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Kyuki images end mein khatam ho jayengi, isliye hum usey wapas kheechengi */
+        transform: translateX(-50%); 
+    }
+}
+
+.main-footer {
+    background-color: #212121 !important; /* Forcefully dark background */
+    color: #ffffff !important;
+    padding: 40px 0 0 0;
+    font-size: 12px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex !important; /* Ensure flexbox works */
+    flex-direction: row !important; /* Force them to be side-by-side on desktop */
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 30px 20px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+    text-align: left !important; /* Sab kuch left align karne ke liye */
+}
+
+/* Jab text center align ho jaata hai toh gaps aate hain, usko theek karne ke liye: */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col h3 {
+    color: #878787;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: left !important;
+}
+
+.footer-col ul li a {
+    color: #fff !important;
+    text-decoration: none;
+    display: block; /* Poori line cover karne ke liye */
+    padding: 3px 0;
+}
+
+/* Bottom Bar (Theek karne ke liye) */
+.footer-bottom {
+    background-color: #172337; /* Darker shade for bottom bar */
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Container for all products */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    background-color: #f1f3f6;
+}
+
+/* Individual Card Styling */
+.product-card {
+    background: #fff;
+    border-radius: 8px;
+    text-decoration: none; /* Link underline hatane ke liye */
+    color: #212121;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Image section */
+.image-container {
+    position: relative;
+    width: 100%;
+    padding-top: 125%; /* 4:5 aspect ratio for images */
+}
+
+.image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Badge (New Arrival / #Oversized) */
+.badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: #e0e0e0;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.orange-badge {
+    background: #ff6f61;
+    color: white;
+}
+
+/* Text & Price Section */
+.product-info {
+    padding: 10px;
+}
+
+.brand-name {
+    font-size: 13px;
+    color: #878787;
+    margin-bottom: 4px;
+}
+
+.product-desc {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 8px;
+}
+
+.price-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #878787;
+    font-size: 12px;
+}
+
+.discounted-price {
+    font-weight: bold;
+    font-size: 15px;
+    color: #212121;
+}

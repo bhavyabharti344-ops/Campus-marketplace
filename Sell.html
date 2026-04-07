@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell</title>
+   <link rel="stylesheet" href="Sell.css">
+</head>
+<body>
+    <div class="topbar">
+     Got something to sell?Turn your unused items into cash!
+    </div>
+
+    <!-- CATEGORY BOX -->
+
+<div class="category-box">
+  <h3>CHOOSE A CATEGORY</h3>
+
+  <div class="item" onclick="selectCategory('Kettle')">🫖 Kettle <span>›</span></div>
+  <div class="item" onclick="selectCategory('Bike')">🏍 Bike <span>›</span></div>
+  <div class="item" onclick="selectCategory('Bicycle')">🚲 Bicycle <span>›</span></div>
+  <div class="item" onclick="selectCategory('Laptop')">💻 Laptop <span>›</span></div>
+  <div class="item" onclick="selectCategory('Table Fan')">🌀 Table Fan <span>›</span></div>
+  <div class="item" onclick="selectCategory('Study Table')">📚 Study Table <span>›</span></div>
+  <div class="item" onclick="selectCategory('Grocery')">🛒 Grocery <span>›</span></div>
+  <div class="item" onclick="selectCategory('Stationery')">✏️ Stationery <span>›</span></div>
+  <div class="item" onclick="selectCategory('Sports')">🏏 Sports <span>›</span></div>
+  <div class="item" onclick="selectCategory('Books')">📖 Books <span>›</span></div>
+  <div class="item" onclick="selectCategory('Electronics')">🔌 Electronics <span>›</span></div>
+  <div class="item" onclick="selectCategory('Hostel Essentials')">🛏 Hostel Essentials <span>›</span></div>
+  <div class="item" onclick="selectCategory('Bags')">🎒 Bags <span>›</span></div>
+  <div class="item" onclick="selectCategory('Others')">📦 Others <span>›</span></div>
+
+</div> <!-- ✅ ye missing tha -->
+
+<!-- SELL FORM -->
+<div id="sellForm" style="display:none; margin-top:20px;">
+  <h2>Sell Your Item</h2>
+
+  <input type="text" id="category" placeholder="Category" readonly><br><br>
+  <input type="text" placeholder="Item Name"><br><br>
+  <input type="text" placeholder="Price"><br><br>
+  <button>Submit</button>
+</div>
+
+<script src="Sell.js"></script>
+
+
+
+</body>
+</html>
