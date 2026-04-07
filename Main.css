@@ -312,3 +312,233 @@
     font-size: 15px;
     color: #212121;
 }
+
+
+/* Suggested For You */
+.section-header {
+    font-size: 20px;
+    font-weight: 900; 
+    color: #212121;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+    display: block; 
+}
+
+
+.product-card img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+
+.product-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+}
+
+.shelf-item {
+    flex: 1;
+    min-width: 150px;
+    text-decoration: none; 
+    color: inherit;
+    display: block;
+    transition: transform 0.2s; 
+}
+
+.shelf-item:active {
+    transform: scale(0.98); 
+}
+
+
+.price-info {
+    font-size: 14px;
+    font-weight: bold;
+    color: #212121;
+    margin: 4px 0;
+}
+
+/* best-quality-products */
+.best-quality-container {
+    background-color: #FFC107;
+    border-radius: 12px;
+    padding: 10px;
+    max-width: 1100px;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+
+.product-shelf {
+    background-color: #fff;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    overflow-x: auto;
+}
+
+.image-box {
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-title {
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.product-tag {
+    font-size: 13px;
+    font-weight: bold;
+    color: #000;
+}
+
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f1f3f6;
+    padding: 20px;
+}
+
+.more-products-container {
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+}
+
+.main-header {
+    font-size: 32px;
+    font-weight: 800;
+    color: #212121;
+    margin-bottom: 20px;
+}
+
+.product-grid2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 barabar columns */
+    gap: 15px;
+}
+
+.product-card2 {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-wrapper {
+    position: relative;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 3/4; /* Screenshot jaisi tall image height */
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Badges Styling */
+.badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.grey-badge { background: #e0e0e0; color: #444; }
+.orange-badge { background: #ff6f61; color: #fff; }
+
+.ad-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(0,0,0,0.4);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+.rating-badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: #fff;
+    padding: 2px 6px;
+    font-size: 11px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Info Section */
+.info-section {
+    padding: 10px 2px;
+}
+
+.product-name {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 5px 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.price-row {
+    margin: 0;
+    font-size: 14px;
+}
+
+.price {
+    font-weight: bold;
+    color: #212121;
+}
+
+/* Hover effect */
+.product-card:hover .image-wrapper {
+    opacity: 0.9;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr); /* Mobile pe 2 products ek line mein */
+    }
+}
+
+
+
+
+
+
+
+
+
