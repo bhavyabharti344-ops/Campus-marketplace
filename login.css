@@ -31,16 +31,18 @@ body {
         linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)),
         url("https://iiitbh.ac.in/sites/default/files/2020-05/Proposed%20IIIT%20Bhagalpur%20Building1.jpg")
         no-repeat center center/cover;
-        background-size:85%;
+        background-size:cover;
+        background-position: center;
+
 }
 
 /* Main Box */
 .container {
     background: rgba(255, 255, 255, 0.9);
-    padding: 35px 25px;
+    padding: 40px;
     border-radius: 12px;
-    height:380;
-    width: 400px;        
+    height:320px;
+    width: 500px;        
     
     text-align: center;
     box-shadow: 0 0 45px rgba(0,0,0,0.3);
