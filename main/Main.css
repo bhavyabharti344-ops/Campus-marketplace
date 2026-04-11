@@ -520,4 +520,39 @@ body {
 
 
 
+.bluecontainer {
+    /* Blue Gradient Background */
+    background: linear-gradient(to right, #6ec1f1, #bce7ff);
+    padding: 20px;
+    border-radius: 15px;
+    font-family: sans-serif;
+    margin: 20px;
+}
+.blue{
+    display: flex;
+    gap: 15px; 
+}
+
+.blue-card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.blue-card img {
+    width: 93%;
+    height: 180px;
+    object-fit: cover; /* इमेज को सही से फिट करने के लिए */
+    border-radius: 5px;
+}
+
+.blue-card p {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #555;
+}
+
 
