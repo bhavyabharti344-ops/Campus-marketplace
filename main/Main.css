@@ -66,72 +66,53 @@
             align-items: center;
         }
 
-
-        /* 1. Main Slider Container */
-.slider {
-  width: 100%;           /* Poori width cover karne ke liye */
-  height: auto;          /* Image ki height ke hisaab se adjust hoga */
-  overflow: hidden;      /* Extra images ko hide karne ke liye */
+        .slider {
+  /* Poori screen use karne ke liye width badha di hai */
+  width: 98%; 
+  margin: 0 auto;
+  overflow: hidden;
   position: relative;
 }
 
-/* 2. Moving Track */
 .slide-track {
   display: flex;
-  width: 1100%;          /* 11 images hain, isliye 11 * 100% = 1100% */
-  animation: scroll-pause 38.5s infinite; /* (3s pause + 0.5s slide) * 11 images = 38.5s */
+  /* Gap ko thoda kam kiya hai taaki images ko zyada jagah mile */
+  gap: 10px; 
+  animation: infinite-scroll 30s infinite ease-in-out;
 }
 
-/* 3. Individual Slide */
 .slide {
-  width: 100%;           /* Track ka 1/11th part i.e., viewport ki poori width */
-  flex-shrink: 0;
+  /* Is calculation se har image container ka approx 1/3 area legi. 
+     Isse width pehle se kaafi badh jayegi. */
+  flex: 0 0 calc(33.33% - 7px); 
+  box-sizing: border-box;
 }
 
 .slide img {
-  width: 100%;           /* Image ko container ki poori width pe stretch karega */
+  width: 100%;
+  /* Height aap apne hisaab se adjust kar sakte hain (e.g., 450px or 500px) */
+  height: 450px; 
   display: block;
-  object-fit: cover;     /* Image crop hokar fit ho jayegi bina stretch hue */
+  object-fit: cover;
+  border-radius: 15px; /* Screenshot jaisa rounded look */
 }
 
-/* 4. Animation Logic (3s Pause + 0.5s Transition) */
-@keyframes scroll-pause {
-  /* Image 1 */
-  0%, 8.2%   { transform: translateX(0); }
-  
-  /* Slide to Image 2 */
-  9.1%, 17.3% { transform: translateX(-100%); }
-  
-  /* Slide to Image 3 */
-  18.2%, 26.4% { transform: translateX(-200%); }
-  
-  /* Slide to Image 4 */
-  27.3%, 35.5% { transform: translateX(-300%); }
-  
-  /* Slide to Image 5 */
-  36.4%, 44.6% { transform: translateX(-400%); }
-  
-  /* Slide to Image 6 */
-  45.5%, 53.7% { transform: translateX(-500%); }
-  
-  /* Slide to Image 7 */
-  54.6%, 62.8% { transform: translateX(-600%); }
-  
-  /* Slide to Image 8 */
-  63.7%, 71.9% { transform: translateX(-700%); }
-  
-  /* Slide to Image 9 */
-  72.8%, 81.0% { transform: translateX(-800%); }
-  
-  /* Slide to Image 10 */
-  81.9%, 90.1% { transform: translateX(-900%); }
-  
-  /* Slide to Image 11 */
-  91.0%, 99.2% { transform: translateX(-1000%); }
-  
-  /* Reset to Start */
-  100% { transform: translateX(0); }
+/* Animation loop (same logic as before) */
+@keyframes infinite-scroll {
+  0%, 8%    { transform: translateX(0); }
+  9%, 17%   { transform: translateX(calc(-1 * (33.33% + 3.33px))); }
+  18%, 26%  { transform: translateX(calc(-2 * (33.33% + 3.33px))); }
+  27%, 35%  { transform: translateX(calc(-3 * (33.33% + 3.33px))); }
+  36%, 44%  { transform: translateX(calc(-4 * (33.33% + 3.33px))); }
+  45%, 53%  { transform: translateX(calc(-5 * (33.33% + 3.33px))); }
+  54%, 62%  { transform: translateX(calc(-6 * (33.33% + 3.33px))); }
+  63%, 71%  { transform: translateX(calc(-7 * (33.33% + 3.33px))); }
+  72%, 80%  { transform: translateX(calc(-8 * (33.33% + 3.33px))); }
+  81%, 89%  { transform: translateX(calc(-9 * (33.33% + 3.33px))); }
+  90%, 98%  { transform: translateX(calc(-10 * (33.33% + 3.33px))); }
+  100%      { transform: translateX(calc(-11 * (33.33% + 3.33px))); }
 }
+
 
 .interactive{
     margin-left: 20px;
@@ -534,3 +515,9 @@ body {
         grid-template-columns: repeat(2, 1fr); /* Mobile pe 2 products ek line mein */
     }
 }
+
+
+
+
+
+
