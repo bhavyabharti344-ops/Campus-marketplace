@@ -55,6 +55,33 @@
   gap: 12px;
 }
 
+
+
+
+.sell-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 30px; /* horizontal pill shape */
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  color: white;
+
+  /* dual color gradient */
+  background: linear-gradient(45deg, #ff4d6d, #ff9a3c);
+
+  /* smooth look */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+.sell-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #e63950, #ff7a1a);
+}
+
+
 .home-tab.active {
   background: #ffe500;
   padding: 5px 15px;
