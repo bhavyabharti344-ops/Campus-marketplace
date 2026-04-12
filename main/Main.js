@@ -24,3 +24,13 @@ function prevSlide() {
 
 // Auto slide
 setInterval(nextSlide, 3000);
+
+const tabs = document.querySelectorAll(".category-tab");
+
+tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+        // optional highlight effect
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+    });
+});
