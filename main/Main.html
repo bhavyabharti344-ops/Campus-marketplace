@@ -7,53 +7,53 @@
     <link rel="stylesheet" href="Main.css">
 </head>
 <body>
-    <header>
+    
 
-
-        <nav>
-            <div class="top-navbar">
-                <a href="home.html">
-                    <img width="50px"   src="C:\Users\sonim\campus\Campus-marketplace\images\CampuMarketplaceLogo.png" alt="main-logo">
-                </a>
-
-                <a href="../Sell/Sell.html" target="_blank">
-                    <img width="50px" src="https://img.freepik.com/premium-vector/buy-sell-circle-logo-orange-blue-graphic_327278-3953.jpg?semt=ais_incoming&w=740&q=80">
-                </a>
-                <a href="account.html" target="_blank">
-                    <img width="50px" src="https://static.vecteezy.com/system/resources/previews/006/732/119/non_2x/account-icon-sign-symbol-logo-design-free-vector.jpg">
-                </a>
-                <a href="cart.html" target="_blank">
-                    <img width="50px" src="https://i.pinimg.com/736x/65/d6/dd/65d6ddc76d5ddbf5788ba76205b8bec0.jpg">
-                </a>
-                <a href="../login.html" target="blank">
-                    <img width="50px" src="https://cdn-icons-png.flaticon.com/512/747/747376.png">
-                </a>
-               <a href="../signin.html" target="_blank">
-                    <img width="50px" src="https://cdn-icons-png.flaticon.com/512/1828/1828506.png"><br>
-                    Sign In
-                </a>
+    <header class="header-container">
+    <nav class="navbar">
+        <div class="top-row">
+            <div class="tabs-group">
+                <div class="home-tab active">
+                    <a href="Main.html"><img src="CampuMarketplaceLogo.png" alt="CampusMarket"></a>
+                </div>
+                <div class="mode-tab">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/minutes-dark-4d220b.svg" alt="Sell">
+                </div>
+                <div class="mode-tab">
+                   <button class="auth-btn">Sign in</button>
+                </div>
+                <div class="mode-tab">
+                   <button class="auth-btn">Login</button>
+                </div>
             </div>
+            
+        </div>
 
-    <!-- Second Div (Search Bar) -->
-            <div class="search-bar">
-                <input type="text" placeholder="Search for products">
-                <i class="fa fa-search"></i>
+        <div class="bottom-row">
+            <div class="search-box">
+                <input type="text" placeholder="Search for Products">
             </div>
-            <br><hr><br>
+            
+            <div class="user-actions">
+                <div class="action-item">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-5be3db.svg" alt="User">
+                </div>
+                <div class="action-item">
+                    <div class="cart-wrapper">
+                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg" alt="Cart">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header><br>
 
-            <div height="60px" class="catogaries">
-                <a href="link" style="white-space:pre-wrap;  text-decoration: none; display:flex; align-items: center"><h3>For you                </h3></a>
-                <a href="link"  style="white-space: pre-wrap; text-decoration: none; display:flex; align-items: center" ><h3>Mobiles                 </h3></a>
-                <a href="link"   style="white-space: pre-wrap;  text-decoration: none; display:flex; align-items: center"><h3>Electronics               </h3></a>
-                <a href="link"    style="white-space: pre-wrap;  text-decoration: none; display:flex; align-items: center"><h3>Bikes                </h3></a>
-                <a href="link" style="white-space: pre-wrap;  text-decoration: none; display:flex; align-items: center"><h3>Bicycles                </h3></a>
-            </div><br><hr>
 
 
+         
 
 
-        </nav><br>
-    </header><br><br>
+        
     <div class="slider-container">
     <div class="slider">
         <div class="slide-track">
@@ -74,7 +74,7 @@
             <div class="slide"><img src="https://i.pinimg.com/736x/4e/4c/19/4e4c19630641a656922e9df3006f4d5c.jpg"></div>
         </div>
     </div>
-    </div>
+    </div><br><br>
 
 
     
@@ -617,7 +617,7 @@
 
 
     </div>
-</div>
+</div><br>
 
 
     
@@ -645,7 +645,7 @@
         <div class="footer-container">
             
             <div class="footer-col">
-                <h3>ABOUT</h3>
+                <span><b>About:</b></span>
                 <ul>
                     <li><a href="#">Contact Us</a></li>
                     <li><a href="#">About Us</a></li>
@@ -657,16 +657,7 @@
             </div>
 
             <div class="footer-col">
-                <h3>GROUP COMPANIES</h3>
-                <ul>
-                    <li><a href="#">Myntra</a></li>
-                    <li><a href="#">Cleartrip</a></li>
-                    <li><a href="#">Shopsy</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-col">
-                <h3>HELP</h3>
+                <span><b>Help:</b></span>
                 <ul>
                     <li><a href="#">Payments</a></li>
                     <li><a href="#">Shipping</a></li>
@@ -676,49 +667,36 @@
             </div>
 
             <div class="footer-col">
-                <h3>CONSUMER POLICY</h3>
+                <span><b>Consumer Policy:</b></span>
                 <ul>
                     <li><a href="#">Cancellation & Returns</a></li>
                     <li><a href="#">Terms Of Use</a></li>
                     <li><a href="#">Security</a></li>
                     <li><a href="#">Privacy</a></li>
                     <li><a href="#">Sitemap</a></li>
-                    <li><a href="#">Grievance Redressal</a></li>
                 </ul>
             </div>
 
             <div class="vertical-divider"></div>
 
             <div class="footer-col address-col">
-                <h3>Mail Us:</h3>
-                <p>Flipkart Internet Private Limited,<br>
-                Buildings Alyssa, Begonia &<br>
-                Clove Embassy Tech Village,<br>
-                Outer Ring Road, Devarabeesanahalli Village,<br>
-                Bengaluru, 560103,<br>
-                Karnataka, India</p>
-                
-                <div class="social-section">
-                    <h3>Social:</h3>
-                    <div class="social-icons">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
+                <span><b>Mail Us:</b></span><br>
+                <p><br>aastha.250101005@iiitbh.ac.in<br>
+                bhavya.250101049@iiitbh.ac.in<br>
+                ekta.250101061@iiitbh.ac.in<br>
+                govind.250101005@iiitbh.ac.in<br>
+                soni.250101151@iiitbh.ac.in<br>
+                Bihar, India</p>
+            </div>   
+
 
             <div class="footer-col address-col">
-                <h3>Registered Office Address:</h3>
-                <p>Flipkart Internet Private Limited,<br>
-                Buildings Alyssa, Begonia &<br>
-                Clove Embassy Tech Village,<br>
-                Outer Ring Road, Devarabeesanahalli Village,<br>
-                Bengaluru, 560103,<br>
-                Karnataka, India<br>
-                CIN : U51109KA2012PTC066107<br></div>
-        </div>
+                <span><b>Address:</b></span>
+                <p><br>CampusMarketplace internet limited,<br>
+                IIIT Bhagapur,<br>
+                Sabour Road, Bhagalpur,<br>
+                Bihar,India<br>
+            </div>
 
             
             
@@ -728,7 +706,5 @@
     </footer>
 
 
-
-    <!-- <script src="java.js"></script> -->
 </body>
 </html>

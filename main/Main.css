@@ -5,58 +5,146 @@
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+    
 }
 
     body{
             margin:0;
             font-family: Arial;
             overflow-x: hidden;
-        }
-
-        /* Top Navbar */
-        .top-navbar{
-            /* background-color:#2874f0; */
-            display:flex;
-            align-items:center;
-            padding:15px;
-            justify-content: flex-start;
-        }
-
-        .top-navbar a{
-            padding-right: 20px;
-            color:white;
-            text-decoration:none;
-            font-size:18px;
-            font-weight:bold;
-        }
-
-        .top-navbar img{
-            height:35px;
-        }
-
-        .search-bar {
-            margin-left: 10px;
-        }
-
-        .search-bar input {
-            border: 2px solid blue;  
-            border-radius: 10px;   
-            padding: 8px;
-            outline: none;
-        }
-
-        .search-bar input:focus {
-            border-color: blue;
+             /* Saare bade blocks ko center kar dega */
+            max-width: 1240px; /* Flipkart ki standard width ke aas-paas */
+            margin: 0 auto;    /* Top-bottom 0, Left-right auto (Center karne ke liye) */
+            padding: 0 20px;
+            text-align: left;
+            display: block;
+            width: 100%;
         }
 
 
-        .search-bar i {
-        position: absolute;
-        left: 10px;
-        top: 50%;
-        transform: translateY(-50%);
-        color: gray;
-        }
+.header-container {
+  background: #fff;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column; /* Row 1 aur Row 2 ko upar neeche karne ke liye */
+  gap: 15px;
+  max-width: 100%; /* Ya phir koi badi fixed width */
+  margin: 0;       /* Auto hata kar 0 kar dein */
+  padding: 0;
+}
+
+.top-row, .bottom-row {
+    display: flex !important;
+    justify-content: flex-start !important; /* Items ko left mein dhakelta hai */
+    align-items: center;
+    gap: 20px;
+    width: 100%; /* Poori width cover karne ke liye */
+}
+
+.top-row {
+    gap: 20px;
+}
+
+.tabs-group {
+  display: flex;
+  gap: 12px;
+}
+
+.home-tab.active {
+  background: #ffe500;
+  padding: 5px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.mode-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background: #f0f2f5;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.auth-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Bottom Row Styling */
+.bottom-row {
+  gap: 30px;
+}
+
+.search-box {
+  flex-grow: 1; /* Search bar poori jagah le lega */
+  display: flex;
+  background: #f0f5ff;
+  border-radius: 8px;
+  padding: 5px 15px;
+  border: 1px solid #e0e0e0;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 8px;
+  outline: none;
+}
+
+.user-actions {
+  display: flex;
+  gap: 25px;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.cart-wrapper {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #ff6161;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
         .catogaries{
@@ -65,6 +153,24 @@
             margin-left: 50px;
             align-items: center;
         }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
         .slider {
   /* Poori screen use karne ke liye width badha di hai */
@@ -143,6 +249,30 @@
         transform: translateX(-50%); 
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .main-footer {
     background-color: #212121 !important; /* Forcefully dark background */
@@ -341,13 +471,37 @@
     margin: 4px 0;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* best-quality-products */
 .best-quality-container {
     background-color: #FFC107;
     border-radius: 12px;
-    padding: 10px;
+    padding: 8px;
     max-width: 1100px;
-    margin: 20px auto;
+    margin: 5px auto;
     font-family: sans-serif;
 }
 
@@ -391,6 +545,27 @@
     font-weight: bold;
     color: #000;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
