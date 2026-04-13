@@ -55,6 +55,11 @@
   gap: 12px;
 }
 
+.bottons.group{
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
 
 
 
