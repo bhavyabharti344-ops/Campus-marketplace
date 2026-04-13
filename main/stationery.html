@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stationery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #f1f3f6, #e3ecff);
+    padding: 30px;
+}
+
+.more-products-container{
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.main-header{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.product-grid2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card2{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product-card2:hover{
+    transform: translateY(-10px);
+}
+
+.image-wrapper{
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.image-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-section{
+    padding: 12px;
+    text-align: center;
+}
+
+.product-name{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.price{
+    font-weight: bold;
+    font-size: 16px;
+    color: #2874f0;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ✅ STATIONERY PAGE -->
+<div class="more-products-container">
+    <div class="main-header">Stationery</div>
+
+    <div class="product-grid2">
+
+        <!-- 1 -->
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/6d/13/33/6d133324209cac0e6a790e71afb2a20a.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name">SPS Notebook</p>
+                <p class="price">₹99</p>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/95/be/18/95be1819a11b6296caafd8a9c50c0201.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name">INFIRAX Folder</p>
+                <p class="price">₹40</p>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/82/57/60/825760e094b7fc2a943563e6bef485f0.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name">Apsara Sticky Notes</p>
+                <p class="price">₹120</p>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/41/02/f1/4102f1cb25f64792cba045f612e74353.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name">Chalk Box</p>
+                <p class="price">₹312</p>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/1d/f6/53/1df653f29a77d0520a36414dc8ad527c.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name">Classmate Notebook Set</p>
+                <p class="price">₹70</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ✅ DYNAMIC PRODUCTS -->
+<div class="more-products-container">
+    <div class="main-header">Added Items</div>
+
+    <div class="product-grid2" id="product-list"></div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    let products = JSON.parse(localStorage.getItem("products")) || [];
+    let container = document.getElementById("product-list");
+
+    products.forEach(p => {
+
+        let category = (p.category || "")
+            .toLowerCase()
+            .replace(/\s/g, "");
+
+        if (category === "stationery") {
+
+            container.innerHTML += `
+                <div class="product-card2">
+                    <div class="image-wrapper">
+                        <img src="${p.image}">
+                    </div>
+                    <div class="info-section">
+                        <p class="product-name">${p.name}</p>
+                        <p class="price">₹${p.price}</p>
+                    </div>
+                </div>
+            `;
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>
