@@ -205,8 +205,7 @@
 
 
 
-        .slider {
-  /* Poori screen use karne ke liye width badha di hai */
+        /* .slider {
   width: 98%; 
   margin: 0 auto;
   overflow: hidden;
@@ -215,28 +214,24 @@
 
 .slide-track {
   display: flex;
-  /* Gap ko thoda kam kiya hai taaki images ko zyada jagah mile */
   gap: 10px; 
   animation: infinite-scroll 30s infinite ease-in-out;
 }
 
 .slide {
-  /* Is calculation se har image container ka approx 1/3 area legi. 
-     Isse width pehle se kaafi badh jayegi. */
   flex: 0 0 calc(33.33% - 7px); 
   box-sizing: border-box;
 }
 
 .slide img {
   width: 100%;
-  /* Height aap apne hisaab se adjust kar sakte hain (e.g., 450px or 500px) */
   height: 450px; 
   display: block;
   object-fit: cover;
-  border-radius: 15px; /* Screenshot jaisa rounded look */
+  border-radius: 15px; 
 }
 
-/* Animation loop (same logic as before) */
+
 @keyframes infinite-scroll {
   0%, 8%    { transform: translateX(0); }
   9%, 17%   { transform: translateX(calc(-1 * (33.33% + 3.33px))); }
@@ -251,6 +246,42 @@
   90%, 98%  { transform: translateX(calc(-10 * (33.33% + 3.33px))); }
   100%      { transform: translateX(calc(-11 * (33.33% + 3.33px))); }
 }
+ */
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide-track {
+    display: flex;
+    gap: 10px;
+    transition: transform 0.6s ease-in-out; /* Slide speed */
+}
+
+.slide.full {
+    flex: 0 0 100%; /* Pehli image poori screen */
+}
+
+.slide.standard {
+    flex: 0 0 calc(33.33% - 10px); /* Baki images 1 screen pe 3 */
+}
+
+.slide img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+
+
+
+
+
+
+
 
 
 .interactive{
