@@ -90,6 +90,7 @@
   flex-grow: 1; /* Search bar poori jagah le lega */
   display: flex;
   background: #f0f5ff;
+  border: 2px solid blue;
   border-radius: 8px;
   padding: 5px 15px;
   border: 1px solid #e0e0e0;
