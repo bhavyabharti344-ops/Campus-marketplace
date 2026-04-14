@@ -1,66 +1,33 @@
-// let index = 0;
-// let slides = document.getElementById("slides");
-// const totalSlides = 3;
-
-// function showSlide() {
-//     slides.style.transform = `translateX(-${index * 100}%)`;
-// }
-
-// function nextSlide() {
-//     index++;
-//     if(index >= totalSlides) {
-//         index = 0;
-//     }
-//     showSlide();
-// }
-
-// function prevSlide() {
-//     index--;
-//     if(index < 0) {
-//         index = totalSlides - 1;
-//     }
-//     showSlide();
-// }
-
-// setInterval(nextSlide, 3000);
-
-// const tabs = document.querySelectorAll(".category-tab");
-
-// tabs.forEach(tab => {
-//     tab.addEventListener("click", () => {
-//         tabs.forEach(t => t.classList.remove("active"));
-//         tab.classList.add("active");
-//     });
-// });
-
-
-
-
-
-
-
-
-
-
 const track = document.getElementById('track');
-const slides = document.querySelectorAll('.slide');
+const slides = Array.from(document.querySelectorAll('.slide'));
 let currentIndex = 0;
+
+// 1. Pehli kuch slides ko copy karke last mein lagao (Seamless loop ke liye)
+const clonesCount = 3; // Jitni images ek baar mein dikhti hain
+for (let i = 0; i < clonesCount; i++) {
+    const clone = slides[i].cloneNode(true);
+    track.appendChild(clone);
+}
 
 function startSlider() {
     setInterval(() => {
         currentIndex++;
-
-        // Agar saari images khatam ho jayein, toh wapas 0 par
-        if (currentIndex >= slides.length) {
-            currentIndex = 0;
-        }
-
-        // offsetLeft se har image ki exact position milti hai
-        const moveAmount = slides[currentIndex].offsetLeft;
         
+        // Transition enable rakhein
+        track.style.transition = "transform 0.6s ease-in-out";
+        const moveAmount = track.children[currentIndex].offsetLeft;
         track.style.transform = `translateX(-${moveAmount}px)`;
-    }, 3000); // 3 second ka wait
+
+        // 2. Jab hum clone par pahunch jayein
+        if (currentIndex >= slides.length) {
+            setTimeout(() => {
+                // Bina animation ke wapas 0 par jump karein
+                track.style.transition = "none";
+                currentIndex = 0;
+                track.style.transform = `translateX(0px)`;
+            }, 600); // Ye time transition speed (0.6s) ke barabar hona chahiye
+        }
+    }, 2000); // 2 second ka gap
 }
 
-// Start the slider
 startSlider();
