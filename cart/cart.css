@@ -16,12 +16,14 @@ body {
     background: var(--bg);
     color: var(--text);
     transition: 0.3s;
+    background: linear-gradient(90deg,#e8eedd,#eeeeb9);
+
 }
 
 /* NAVBAR */
 .navbar {
     backdrop-filter: blur(10px);
-    background: rgba(40,116,240,0.9);
+    background: rgba(248, 100, 51, 0.9);
     color: white;
     padding: 12px 40px;
     display: flex;
