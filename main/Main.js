@@ -79,3 +79,49 @@ window.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+
+
+// 🔹 LOAD CART COUNT ON PAGE LOAD
+let cartData = JSON.parse(localStorage.getItem("cart") || "[]");
+let countEl = document.getElementById("cartCount");
+if (countEl) countEl.innerText = cartData.length;
+
+
+// 🔹 ADD TO CART FUNCTION (AUTO FOR ALL BUTTONS)
+document.querySelectorAll(".add-btn").forEach(btn => {
+    btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+
+        const card = btn.closest(".product-card, .product-card2");
+
+        if (!card) return;
+
+        const nameEl = card.querySelector(".product-name, .brand-name");
+        const priceEl = card.querySelector(".price, .discounted-price");
+
+        if (!nameEl || !priceEl) return;
+
+        const name = nameEl.innerText.trim();
+        const price = parseInt(priceEl.innerText.replace("₹", "").trim());
+
+        let cart = JSON.parse(localStorage.getItem("cart") || "[]");
+
+        // 🔥 Avoid duplicates (optional but added)
+        let existing = cart.find(i => i.name === name);
+
+        if (existing) {
+            existing.quantity = (existing.quantity || 1) + 1;
+        } else {
+            cart.push({ name, price, quantity: 1 });
+        }
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        // 🔄 Update cart count
+        let count = document.getElementById("cartCount");
+        if (count) count.innerText = cart.length;
+
+        alert(name + " added to cart 🛒");
+    });
+});

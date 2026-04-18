@@ -42,13 +42,13 @@ else {
     let total = 0;
 
     cart.forEach((item,i)=>{
-        total += item.price;
+        total += item.price * (item.quantity || 1);
 
         html += `
         <div class="item">
             <div>
                 <h4>${item.name}</h4>
-                <p>₹${item.price}</p>
+                <p>₹${item.price} x ${item.quantity || 1}</p>
             </div>
             <span class="remove" onclick="removeItem(${i})">Remove</span>
         </div>`;
