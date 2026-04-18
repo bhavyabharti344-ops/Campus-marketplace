@@ -47,29 +47,71 @@
 </header><br>
 
 
+<div class="slider">
 
+<div class="slides" id="slides">
+  <div class="slide"><img src="Home _ Indian Institute of Information Technology Bhagalpur - Google Chrome 13-04-2026 14_59_50 (1).png"></div>
+  <div class="slide"><img src="image1.jpg"></div>
+  <div class="slide"><img src="image.jpg"></div>
+  <div class="slide"><img src="image3.png"></div>
+  <div class="slide"><img src="image4.png"></div>
+  <div class="slide"><img src="image5.png"></div>
+  <div class="slide"><img src="image6.png"></div>
+</div>
+
+<div class="arrow left-arrow" onclick="prev()">❮</div>
+<div class="arrow right-arrow" onclick="next()">❯</div>
+
+
+
+</div>
+
+<div class="dots">
+  <span class="dot active" onclick="go(0)"></span>
+  <span class="dot" onclick="go(1)"></span>
+  <span class="dot" onclick="go(2)"></span>
+  <span class="dot" onclick="go(3)"></span>
+  <span class="dot" onclick="go(4)"></span>
+  <span class="dot" onclick="go(5)"></span>
+  <span class="dot" onclick="go(6)"></span>
+  <span class="dot" onclick="go(7)"></span>
+</div>
+
+<script>
+let index = 0;
+let slides = document.getElementById("slides");
+let dots = document.getElementsByClassName("dot");
+let totalSlides = document.querySelectorAll(".slide").length;
+
+function showSlide(i){
+  index = i;
+  slides.style.transform = "translateX(" + (-100 * index) + "%)";
+  
+  for(let d of dots) d.classList.remove("active");
+  if(dots[index]) dots[index].classList.add("active");
+}
+
+function next(){
+  index = (index + 1) % totalSlides;
+  showSlide(index);
+}
+
+function prev(){
+  index = (index - 1 + totalSlides) % totalSlides;
+  showSlide(index);
+}
+
+function go(i){
+  showSlide(i);
+}
+
+setInterval(next, 3000);
+</script>
          
 
 
         
-    <div class="slider-container">
-    <div class="slider">
-        <div class="slide-track" id="track">
-            <div class="slide full"><img src="https://i.pinimg.com/736x/ab/22/82/ab228279eaa931d40778e335e22c1a22.jpg"></div>
-            
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/20/07/94/20079426a10c0af9d0b277e7135dfd16.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/4e/4c/19/4e4c19630641a656922e9df3006f4d5c.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/04/18/1d/04181d62f41914a2c46fbf538c3dce5f.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/1200x/4b/b1/b0/4bb1b0bb86649ea5d902346c93f126c1.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/1200x/de/e6/e0/dee6e0c4386a5a10722f1b2f9a07064e.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/20/07/94/20079426a10c0af9d0b277e7135dfd16.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/4e/4c/19/4e4c19630641a656922e9df3006f4d5c.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/736x/04/18/1d/04181d62f41914a2c46fbf538c3dce5f.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/1200x/4b/b1/b0/4bb1b0bb86649ea5d902346c93f126c1.jpg"></div>
-            <div class="slide standard"><img src="https://i.pinimg.com/1200x/de/e6/e0/dee6e0c4386a5a10722f1b2f9a07064e.jpg"></div>
-        </div>
-    </div>
-</div><br><br>
+    <br><br>
 
 
     
@@ -96,6 +138,107 @@
 
     </div><br>
 
+
+    <!-- 🔥 RECENTLY ADDED SECTION -->
+<div class="recent-section">
+    <div class="section-header">Recently Added</div>
+
+    <div class="recent-grid" id="recentProducts">
+        <!-- Products will come here -->
+    </div>
+</div>
+
+<style>
+.recent-section {
+    padding: 20px;
+    background: #ffffff;
+}
+
+.section-header {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* GRID FIX (better alignment) */
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* CARD */
+.recent-card {
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.recent-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.recent-img-wrapper {
+    position: relative;
+}
+
+.recent-img-wrapper img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.recent-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #ff7f50;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 6px;
+}
+
+/* INFO */
+.recent-info {
+    padding: 10px;
+}
+
+.recent-name {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.recent-price {
+    color: #ff4500;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.recent-meta {
+    font-size: 12px;
+    color: gray;
+}
+
+.recent-seller {
+    font-size: 11px;
+    color: #777;
+
+}
+
+.recent-contact {
+    font-size: 12px;
+    color: #333;
+    margin-top: 5px;
+}
+</style>
 
 
 
