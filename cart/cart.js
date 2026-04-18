@@ -32,7 +32,7 @@ else if(cart.length === 0){
         <h2>Your Cart is Feeling Light 🛒</h2>
         <p style="color:gray;">Add something cool 😌</p>
         <button onclick="window.location.href='../Main/Main.html'" 
-       style="padding:10px 20px;background:#2874f0;color:white;border:none;border-radius:5px;">
+       style="padding:10px 20px;background:#f37d1c;color:white;border:none;border-radius:5px;">
     🛍️ Shop Now
 </button>
     </div>`;
@@ -42,13 +42,13 @@ else {
     let total = 0;
 
     cart.forEach((item,i)=>{
-        total += item.price;
+        total += item.price * (item.quantity || 1);
 
         html += `
         <div class="item">
             <div>
                 <h4>${item.name}</h4>
-                <p>₹${item.price}</p>
+                <p>₹${item.price} x ${item.quantity || 1}</p>
             </div>
             <span class="remove" onclick="removeItem(${i})">Remove</span>
         </div>`;

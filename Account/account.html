@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Account</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 
 /* RESET */
@@ -13,18 +12,6 @@
     padding:0;
     box-sizing:border-box;
     transition:all 0.25s ease;
-}
-.back-arrow {
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    font-size: 22px;
-    color: black;
-    text-decoration: none;
-}
-
-.back-arrow:hover {
-    color: #555;
 }
 
 body{
@@ -247,6 +234,22 @@ body{
 }
 
 
+html, body{
+    height:100%;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+.container{
+    flex:1;
+}
+
+
+
+
 /* ORDER */
 .order{
     display:flex;
@@ -271,9 +274,11 @@ body{
     </a>
 
 <div class="navbar">
+    <span onclick="goHome()" style="cursor:pointer;font-size:22px;">⬅</span>
     My Account
     <button onclick="toggleDark()">🌙</button>
 </div>
+ 
 
 <div class="container">
 
@@ -315,8 +320,11 @@ body{
 <div class="profile-container">
 
 <div class="profile-left">
-    <img id="profilePic" src="https://i.pravatar.cc/100">
+    <img id="profilePic" src="https://i.pinimg.com/736x/8a/fe/34/8afe349691d0b88eb379ac9ed7cdaeeb.jpg">
     <input type="file" id="imgInput">
+    <p id="fileName" style="font-size:13px;color:#666;margin-top:5px;">
+    No file chosen
+    </p>
 
     <h2 id="name">Full Name</h2>
     <p id="email">email@example.com</p>
@@ -363,7 +371,7 @@ body{
 <!-- ADDRESS -->
 <div id="address" class="card" style="display:none;">
 <h3>Saved Addresses</h3>
-<p>Campus Residence, Bhagalpur</p>
+<p>Campus Residence,IIIT Bhagalpur</p>
 </div>
 
 </div>
@@ -437,6 +445,12 @@ body{
 
 
 <script>
+const imgInput = document.getElementById("imgInput");
+const profilePic = document.getElementById("profilePic");
+
+function goHome(){
+    window.location.href = "../main/Main.html";
+}
 
 /* DARK MODE */
 function toggleDark(){
@@ -447,34 +461,34 @@ function toggleDark(){
 let user = JSON.parse(localStorage.getItem("user")) || {};
 
 function loadProfile(){
-    name.innerText = user.name || "Full Name";
-    email.innerText = user.email || "email@example.com";
-    phone.innerText = user.phone || "Not provided";
-    college.innerText = user.college || "Not provided";
+    document.getElementById("name").innerText = user.name || "Full Name";
+    document.getElementById("email").innerText = user.email || "email@example.com";
+    document.getElementById("phone").innerText = user.phone || "Not provided";
+    document.getElementById("college").innerText = user.college || "Not provided";
 
-    nameInput.value = user.name || "";
-    emailInput.value = user.email || "";
-    phoneInput.value = user.phone || "";
-    collegeInput.value = user.college || "";
+    document.getElementById("nameInput").value = user.name || "";
+    document.getElementById("emailInput").value = user.email || "";
+    document.getElementById("phoneInput").value = user.phone || "";
+    document.getElementById("collegeInput").value = user.college || "";
 }
 loadProfile();
-
-/* SAVE */
+ 
 function saveProfile(){
     user = {
-        name: nameInput.value,
-        email: emailInput.value,
-        phone: phoneInput.value,
-        college: collegeInput.value
+        name: document.getElementById("nameInput").value,
+        email: document.getElementById("emailInput").value,
+        phone: document.getElementById("phoneInput").value,
+        college: document.getElementById("collegeInput").value
     };
 
     localStorage.setItem("user", JSON.stringify(user));
 
     loadProfile();
 
-    saveMsg.style.display="block";
-    setTimeout(()=>saveMsg.style.display="none",2000);
+    document.getElementById("saveMsg").style.display="block";
+    setTimeout(()=>document.getElementById("saveMsg").style.display="none",2000);
 }
+
 
 /* IMAGE */
 imgInput.onchange = function(){
@@ -485,20 +499,20 @@ imgInput.onchange = function(){
     };
     reader.readAsDataURL(this.files[0]);
 };
-
 if(localStorage.getItem("profilePic")){
     profilePic.src = localStorage.getItem("profilePic");
+    document.getElementById("fileName").innerText = "Image uploaded ✅";
 }
-
+ 
 /* SECTION SWITCH */
 function showSection(section,el){
-    ["dashboard","profile","orders","wishlist","coins","address"]
-    .forEach(s=>document.getElementById(s).style.display="none");
+     ["dashboard","profile","orders","wishlist","coins","address"]
+     .forEach(s=>document.getElementById(s).style.display="none");
 
-    document.getElementById(section).style.display="block";
+     document.getElementById(section).style.display="block";
 
-    document.querySelectorAll(".sidebar li").forEach(li=>li.classList.remove("active"));
-    if(el) el.classList.add("active");
+     document.querySelectorAll(".sidebar li").forEach(li=>li.classList.remove("active"));
+     if(el) el.classList.add("active");
 }
 
 /* DATA SYSTEM */
@@ -529,7 +543,7 @@ coinCount.innerText = coins;
 /* LOGOUT */
 function logout(){
     localStorage.clear();
-    window.location.href="home.html";
+    window.location.href="../main/Main.html";
 }
 
 </script>

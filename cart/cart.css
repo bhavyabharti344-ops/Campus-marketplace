@@ -24,7 +24,7 @@ body {
 .navbar {
     backdrop-filter: blur(10px);
     background: rgba(248, 100, 51, 0.9);
-    color: white;
+    color: rgb(255, 254, 254);
     padding: 12px 40px;
     display: flex;
     justify-content: space-between;
