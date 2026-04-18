@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Account</title>
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 
 /* RESET */
@@ -13,6 +13,18 @@
     padding:0;
     box-sizing:border-box;
     transition:all 0.25s ease;
+}
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 22px;
+    color: black;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #555;
 }
 
 body{
@@ -254,6 +266,9 @@ body{
 </head>
 
 <body>
+    <a href="../Main/Main.html" class="back-arrow">
+        <i class="fas fa-arrow-left"></i>
+    </a>
 
 <div class="navbar">
     My Account
