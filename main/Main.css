@@ -23,7 +23,7 @@
 
 
 .header-container {
-  background: #eed0d0;
+  background:linear-gradient(90deg,#b4b1b2,#0d575a);;
   padding: 10px 0;
   border-bottom: 1px solid #f0f0f0;
   width: 100%;
