@@ -132,9 +132,8 @@ function saveProduct(event) {
         products.push(product);
         localStorage.setItem("products", JSON.stringify(products));
 
-        // ✅ redirect fix
-        let categoryPage = product.category + ".html";
-        window.location.href = "../categories/" + categoryPage;
+       // 🔥 REDIRECT TO MAIN PAGE AFTER SUBMIT
+window.location.href = "../Main/Main.html";
     };
 
     if(file){

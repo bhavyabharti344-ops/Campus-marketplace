@@ -130,6 +130,107 @@ setInterval(next,3000);
     </div><br>
 
 
+    <!-- 🔥 RECENTLY ADDED SECTION -->
+<div class="recent-section">
+    <div class="section-header">Recently Added</div>
+
+    <div class="recent-grid" id="recentProducts">
+        <!-- Products will come here -->
+    </div>
+</div>
+
+<style>
+.recent-section {
+    padding: 20px;
+    background: #ffffff;
+}
+
+.section-header {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* GRID FIX (better alignment) */
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* CARD */
+.recent-card {
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.recent-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.recent-img-wrapper {
+    position: relative;
+}
+
+.recent-img-wrapper img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.recent-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #ff7f50;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 6px;
+}
+
+/* INFO */
+.recent-info {
+    padding: 10px;
+}
+
+.recent-name {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.recent-price {
+    color: #ff4500;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.recent-meta {
+    font-size: 12px;
+    color: gray;
+}
+
+.recent-seller {
+    font-size: 11px;
+    color: #777;
+
+}
+
+.recent-contact {
+    font-size: 12px;
+    color: #333;
+    margin-top: 5px;
+}
+</style>
+
 
 
 
