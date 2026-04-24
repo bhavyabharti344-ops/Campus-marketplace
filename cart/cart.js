@@ -31,7 +31,7 @@ else if(cart.length === 0){
         <img src="https://cdn-icons-png.flaticon.com/512/11329/11329060.png" style="width:220px;">
         <h2>Your Cart is Feeling Light 🛒</h2>
         <p style="color:gray;">Add something cool 😌</p>
-        <button onclick="window.location.href='../Main/Main.html'" 
+        <button onclick="window.location.href='../main/index.html'" 
        style="padding:10px 20px;background:#f37d1c;color:white;border:none;border-radius:5px;">
     🛍️ Shop Now
 </button>
@@ -103,7 +103,7 @@ function removeItem(i){
 }
 
 function goBack(){
-    window.location.href = "Main.html";
+    window.location.href = "index.html";
 }
 
 function login(){

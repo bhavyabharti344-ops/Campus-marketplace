@@ -8,7 +8,7 @@ document.getElementById("signinBtn").addEventListener("click", function () {
         return;
     }
 
-    // Dummy login check (demo purpose)
+    
     if (email === "test@gmail.com" && password === "1234") {
         alert("Login Successful ✅");
 
