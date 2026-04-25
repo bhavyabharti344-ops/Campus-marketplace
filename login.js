@@ -24,7 +24,11 @@ document.getElementById("verifyOtpBtn").addEventListener("click", function () {
 
         localStorage.setItem("isLoggedIn", "true");
 
+<<<<<<< HEAD
         window.location.href = "../Main/Main.html";
+=======
+        window.location.href = "main/index.html";
+>>>>>>> c1e1d8cb35fdf19c436dd2d800dcbd4a29fdfb39
     } else {
         alert("Wrong OTP ❌");
     }
