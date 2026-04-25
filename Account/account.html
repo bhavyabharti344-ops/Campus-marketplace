@@ -6,7 +6,7 @@
 <title>My Account</title>
 <style>
 
-/* RESET */
+
 *{
     margin:0;
     padding:0;
@@ -20,7 +20,7 @@ body{
     color:#333;
 }
 
-/* NAVBAR */
+
 .navbar{
     background:#ff7a00;
     color:white;
@@ -31,7 +31,7 @@ body{
     justify-content:space-between;
 }
 
-/* DARK MODE */
+
 .dark{
     background:#1e1e1e;
     color:white;
@@ -39,14 +39,14 @@ body{
 .dark .card{background:#2c2c2c;}
 .dark .sidebar{background:#2a2a2a;}
 
-/* LAYOUT */
+
 .container{
     display:flex;
     padding:20px;
     gap:20px;
 }
 
-/* SIDEBAR */
+
 .sidebar{
     width:260px;
     background:#e6f4ea;
@@ -68,10 +68,10 @@ body{
     font-weight:600;
 }
 
-/* CONTENT */
+
 .content{flex:1;}
 
-/* CARD */
+
 .card{
     background:white;
     padding:20px;
@@ -80,7 +80,7 @@ body{
     margin-bottom:20px;
 }
 
-/* PROFILE */
+
 .profile-container{
     display:flex;
     gap:20px;
@@ -111,7 +111,7 @@ body{
     text-align:left;
 }
 
-/* RIGHT */
+
 .profile-right{
     flex:1;
     background:#fff3e6;
@@ -134,7 +134,7 @@ body{
     outline:none;
 }
 
-/* BUTTON */
+
 .btn{
     background:#ff7a00;
     color:white;
@@ -145,7 +145,7 @@ body{
     font-weight:500;
 }
 
-/* STATS */
+
 .stats{
     display:flex;
     gap:10px;
@@ -160,7 +160,7 @@ body{
     text-align:center;
 }
 
-/* QUICK */
+
 .quick-actions{
     margin-top:15px;
     background:#e6f4ea;
@@ -199,10 +199,10 @@ body{
 .footer-col {
     flex: 1;
     min-width: 150px;
-    text-align: left !important; /* Sab kuch left align karne ke liye */
+    text-align: left !important; 
 }
 
-/* Jab text center align ho jaata hai toh gaps aate hain, usko theek karne ke liye: */
+
 .footer-col ul {
     list-style: none;
     padding: 0;
@@ -220,13 +220,13 @@ body{
 .footer-col ul li a {
     color: #fff !important;
     text-decoration: none;
-    display: block; /* Poori line cover karne ke liye */
+    display: block; 
     padding: 3px 0;
 }
 
-/* Bottom Bar (Theek karne ke liye) */
+
 .footer-bottom {
-    background-color: #172337; /* Darker shade for bottom bar */
+    background-color: #172337; 
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -250,7 +250,7 @@ body{
 
 
 
-/* ORDER */
+
 .order{
     display:flex;
     justify-content:space-between;
@@ -258,7 +258,7 @@ body{
     padding:8px 0;
 }
 
-/* SUCCESS MESSAGE */
+
 .success{
     color:green;
     display:none;
@@ -269,7 +269,7 @@ body{
 </head>
 
 <body>
-    <a href="../Main/Main.html" class="back-arrow">
+    <a href="../Main/index.html" class="back-arrow">
         <i class="fas fa-arrow-left"></i>
     </a>
 
@@ -282,7 +282,7 @@ body{
 
 <div class="container">
 
-<!-- SIDEBAR -->
+
 <div class="sidebar">
     <ul>
         <li onclick="showSection('dashboard',this)" class="active">Dashboard</li>
@@ -295,10 +295,10 @@ body{
     </ul>
 </div>
 
-<!-- CONTENT -->
+
 <div class="content">
 
-<!-- DASHBOARD -->
+
 <div id="dashboard" class="card">
     <h3>Overview</h3>
 
@@ -315,7 +315,7 @@ body{
     </div>
 </div>
 
-<!-- PROFILE -->
+
 <div id="profile" class="card" style="display:none;">
 <div class="profile-container">
 
@@ -350,25 +350,25 @@ body{
 </div>
 </div>
 
-<!-- ORDERS -->
+
 <div id="orders" class="card" style="display:none;">
 <h3>Order History</h3>
 <div id="orderList"></div>
 </div>
 
-<!-- WISHLIST -->
+
 <div id="wishlist" class="card" style="display:none;">
 <h3>Your Wishlist</h3>
 <div id="wishList"></div>
 </div>
 
-<!-- COINS -->
+
 <div id="coins" class="card" style="display:none;">
 <h3>Reward Points</h3>
 <p id="coinDisplay"></p>
 </div>
 
-<!-- ADDRESS -->
+
 <div id="address" class="card" style="display:none;">
 <h3>Saved Addresses</h3>
 <p>Campus Residence,IIIT Bhagalpur</p>
@@ -449,7 +449,7 @@ const imgInput = document.getElementById("imgInput");
 const profilePic = document.getElementById("profilePic");
 
 function goHome(){
-    window.location.href = "../main/Main.html";
+    window.location.href = "../main/index.html";
 }
 
 /* DARK MODE */
@@ -543,7 +543,7 @@ coinCount.innerText = coins;
 /* LOGOUT */
 function logout(){
     localStorage.clear();
-    window.location.href="../main/Main.html";
+    window.location.href="../main/index.html";
 }
 
 </script>
