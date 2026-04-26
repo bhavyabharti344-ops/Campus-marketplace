@@ -11,7 +11,7 @@ document.getElementById("sendOtpBtn").addEventListener("click", function () {
 
     generatedOTP = Math.floor(1000 + Math.random() * 9000);
 
-    alert("Your OTP is: " + generatedOTP); // demo
+    alert("Your OTP is: " + generatedOTP);
 
     document.getElementById("otpBox").style.display = "block";
 });
@@ -24,7 +24,12 @@ document.getElementById("verifyOtpBtn").addEventListener("click", function () {
 
         localStorage.setItem("isLoggedIn", "true");
 
+<<<<<<< HEAD
         window.location.href = "main/index.html";
+=======
+        window.location.href = "Main/index.html";; // fix here
+
+>>>>>>> 52bc245af26fe15f7b89a4ff8f661e625586c8e8
     } else {
         alert("Wrong OTP ❌");
     }
