@@ -1,4 +1,3 @@
-
 let user = localStorage.getItem("user");
 let cart = JSON.parse(localStorage.getItem("cart") || "[]");
 
