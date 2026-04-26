@@ -127,7 +127,7 @@ function saveProduct(event) {
             room: document.getElementById("room").value,
             age: document.getElementById("age").value,
 
-            // ✅ IMPORTANT FIX (stationery match correct)
+           
             category: document.getElementById("category").value.toLowerCase().trim(),
 
             image: reader.result
@@ -137,8 +137,8 @@ function saveProduct(event) {
         products.push(product);
         localStorage.setItem("products", JSON.stringify(products));
 
-       // 🔥 REDIRECT TO MAIN PAGE AFTER SUBMIT
-window.location.href = "../Main/Main.html";
+       
+window.location.href = "../Main/index.html";
     };
 
     if(file){

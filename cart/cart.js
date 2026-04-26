@@ -30,7 +30,7 @@ else if(cart.length === 0){
         <img src="https://cdn-icons-png.flaticon.com/512/11329/11329060.png" style="width:220px;">
         <h2>Your Cart is Feeling Light 🛒</h2>
         <p style="color:gray;">Add something cool 😌</p>
-        <button onclick="window.location.href='../Main/Main.html'" 
+        <button onclick="window.location.href='../main/index.html'" 
        style="padding:10px 20px;background:#f37d1c;color:white;border:none;border-radius:5px;">
     🛍️ Shop Now
 </button>
@@ -41,13 +41,13 @@ else {
     let total = 0;
 
     cart.forEach((item,i)=>{
-        total += item.price;
+        total += item.price * (item.quantity || 1);
 
         html += `
         <div class="item">
             <div>
                 <h4>${item.name}</h4>
-                <p>₹${item.price}</p>
+                <p>₹${item.price} x ${item.quantity || 1}</p>
             </div>
             <span class="remove" onclick="removeItem(${i})">Remove</span>
         </div>`;
@@ -102,7 +102,7 @@ function removeItem(i){
 }
 
 function goBack(){
-    window.location.href = "Main.html";
+    window.location.href = "index.html";
 }
 
 function login(){
