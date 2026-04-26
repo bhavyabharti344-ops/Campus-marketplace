@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grocery</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 22px;
+    color: black;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #555;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(to right, #f1f3f6, #e3ecff);
+    padding: 30px;
+}
+
+/* CONTAINER */
+.more-products-container{
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.main-header{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #212121;
+}
+
+/* GRID */
+.product-grid2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.product-card2{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* HOVER EFFECT */
+.product-card2:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE WRAPPER */
+.image-wrapper{
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.image-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* IMAGE ZOOM */
+.product-card2:hover img{
+    transform: scale(1.08);
+}
+
+/* INFO */
+.info-section{
+    padding: 12px;
+    text-align: center;
+}
+
+/* PRODUCT NAME */
+.product-name{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* PRICE */
+.price{
+    font-weight: bold;
+    font-size: 16px;
+    color: #2874f0;
+}
+
+/* OPTIONAL BADGE */
+.product-card2::before{
+    content: "Top Pick";
+    position: absolute;
+    background: #ff6f61;
+    color: white;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    body{
+        padding:15px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <a href="../Main/index.html" class="back-arrow">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+
+<div class="more-products-container">
+    <div class="main-header">Grocery</div>
+
+    <div class="product-grid2">
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://www.bbassets.com/media/uploads/p/l/40353468_1-maggi-double-masala-instant-noodles.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>NESTLE</b> MAGGI</p>
+                <p class="price">₹15</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/NI_CATALOG/IMAGES/ciw/2025/12/17/51a2cd89-2a42-4b2b-ac97-95288e02952d_TYF3262KU8_MN_16122025.png">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>AMUL</b> MILK</p>
+                <p class="price">₹33</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://www.bbassets.com/media/uploads/p/l/40092241_8-britannia-brown-bread-with-goodness-of-wheat-enriched-with-vitamins.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>BRITANNIA</b> BREAD</p>
+                <p class="price">₹45</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT38oUt-qXS-EyEge8tNUk-ovFV4B12Zm-eiFx5sJehwEmxWL885qxOTnVXKRhn2AXqxAs3zbueKgrx9Yj7V4LMCdOelGmgf4nbR73O4JGXPTr_Y1SX9Zfz">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>NESTLE</b> COFFEE</p>
+                <p class="price">₹333</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://m.media-amazon.com/images/I/91b7L1LlR7L.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>HALDIRAM</b> ALL IN ONE</p>
+                <p class="price">₹70</p>
+            </div>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stationery</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 22px;
+    color: black;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #555;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(to right, #f1f3f6, #e3ecff);
+    padding: 30px;
+}
+
+/* CONTAINER */
+.more-products-container{
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.main-header{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #212121;
+}
+
+/* GRID */
+.product-grid2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.product-card2{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* HOVER EFFECT */
+.product-card2:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE WRAPPER */
+.image-wrapper{
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.image-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* IMAGE ZOOM */
+.product-card2:hover img{
+    transform: scale(1.08);
+}
+
+/* INFO */
+.info-section{
+    padding: 12px;
+    text-align: center;
+}
+
+/* PRODUCT NAME */
+.product-name{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* PRICE */
+.price{
+    font-weight: bold;
+    font-size: 16px;
+    color: #2874f0;
+}
+
+/* OPTIONAL BADGE */
+.product-card2::before{
+    content: "Top Pick";
+    position: absolute;
+    background: #ff6f61;
+    color: white;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    body{
+        padding:15px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <a href="../Main/index.html" class="back-arrow">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+
+<div class="more-products-container">
+    <div class="main-header">Stationery</div>
+
+    <div class="product-grid2">
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTPxG5_uPTC4WuKyyR3G4QK7cnwhEuBZ3QsMOL2LrmupOcvLfbdpLXXkPrdqsI1n-Bij2rWbxvOSmNuHbXz7ZYc-sHBzu_IZEJT4ddT6xBLEONjNGZm7dlPfQ">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>BUTTERFLOW</b> PEN (PACK OF 20)</p>
+                <p class="price">₹200</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://chetna.store/cdn/shop/files/original-imagqz9spfhyztfk.jpg?v=1710084279">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>DOMS</b> STATIONERY BOX</p>
+                <p class="price">₹175</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://www.jiomart.com/images/product/original/490062761/classmate-single-line-soft-long-notebook-240-pgs-product-images-o490062761-p490062761-1-202203142341.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>CLASSMATE</b> NOTEBOOK</p>
+                <p class="price">₹45</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2020/12/BZ/KX/AI/13962792/transparent-poly-plastic-a4-documents-file-storage-envelope-folder-bag-with-snap-button-500x500.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>CLASSMATE</b> CLEAR BAG</p>
+                <p class="price">₹50</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://crystalindia.co/cdn/shop/files/7764758C-AB48-42BF-959D-272091D0BD3A.jpg?v=1761890347">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>MR</b> FEVICOL</p>
+                <p class="price">₹20</p>
+            </div>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html></html>

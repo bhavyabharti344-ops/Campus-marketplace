@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ELECTRONICS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 22px;
+    color: black;
+    text-decoration: none;
+}
+
+.back-arrow:hover {
+    color: #555;
+}
+/* BODY */
+body{
+    background: linear-gradient(to right, #f1f3f6, #e3ecff);
+    padding: 30px;
+}
+
+/* CONTAINER */
+.more-products-container{
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.main-header{
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #212121;
+}
+
+/* GRID */
+.product-grid2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.product-card2{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* HOVER EFFECT */
+.product-card2:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE WRAPPER */
+.image-wrapper{
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.image-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* IMAGE ZOOM */
+.product-card2:hover img{
+    transform: scale(1.08);
+}
+
+/* INFO */
+.info-section{
+    padding: 12px;
+    text-align: center;
+}
+
+/* PRODUCT NAME */
+.product-name{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* PRICE */
+.price{
+    font-weight: bold;
+    font-size: 16px;
+    color: #2874f0;
+}
+
+/* OPTIONAL BADGE */
+.product-card2::before{
+    content: "Top Pick";
+    position: absolute;
+    background: #ff6f61;
+    color: white;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    body{
+        padding:15px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <a href="../Main/index.html" class="back-arrow">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+
+<div class="more-products-container">
+    <div class="main-header">ELECTRONICS</div>
+
+    <div class="product-grid2">
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://apollo.olx.in/v1/files/lw4ubei7uvd62-IN/image;s=600x1200;q=60;f=webp">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>BOAT</b> HEADPHONE</p>
+                <p class="price">₹2000</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://apollo.olx.in/v1/files/pp5kawq7fpum3-IN/image;s=1080x1080">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>CELLO</b> KETTLE</p>
+                <p class="price">₹1750</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://apollo.olx.in/v1/files/zldfatfj2bmr2-IN/image;s=1080x1080">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>DURACELL</b> POWERBANK</p>
+                <p class="price">₹4500</p>
+            </div>
+        </a>
+
+        <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBXIt0u6gb_fKgwOcdvolInswGQEMj3HvsrA&s">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>PHILLIPS</b> TABLE LAMP</p>
+                <p class="price">₹200</p>
+            </div>
+        </a>
+
+         <a href="#" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://5.imimg.com/data5/GK/WE/MY-54308179/wired-computer-mouse.jpg">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>DELL</b> MOUSE</p>
+                <p class="price">₹500</p>
+            </div>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>

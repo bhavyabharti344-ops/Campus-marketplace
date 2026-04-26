@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusMarketplace</title>
+    <link rel="stylesheet" href="Main.css">
+</head>
+<body>
+    
+
+    <header class="header-container">
+    <nav class="navbar">
+        <div class="top-row">
+            <div class="tabs-group" >
+
+                    <a href="index.html"><img src="../images/CampuMarketplaceLogo.png" width="160px" alt="CampusMarket"></a>
+            </div>
+            <div class="bottons-group">
+                <a href="../Sell/sell.html" class="sell-btn">+Sell</a>
+                <a href="../signin.html" class="sell-btn">Sign in</a>
+                <a href="../login.html" class="sell-btn">Login</a>
+                <a href="../Account/account.html" class="sell-btn">Account</a>
+                <a href="../cart/cart.html" class="sell-btn">Cart</a>
+
+            </div>
+            
+        </div>
+        
+
+        <div class="bottom-row">
+            <div class="search-box" style="border: 2px solid #0f5062">
+                <input type="text" placeholder="Search for Products">
+            </div>
+
+        <!-- CATEGORY TABS -->
+<div class="category-bar">
+    <a href="foryou.html" class="category-tab">For You</a>
+    <a href="stationery.html" class="category-tab">Stationery</a>
+    <a href="grocery.html" class="category-tab">Grocery</a>
+    <a href="electronics.html" class="category-tab">Electronics</a>
+    <a href="essentials.html" class="category-tab">Essentials</a>
+    
+</div>
+        </div>
+    </nav>
+</header><br>
+
+
+<div class="slider">
+
+<div class="slides" id="slides">
+  <div class="slide"><img src="Home _ Indian Institute of Information Technology Bhagalpur - Google Chrome 13-04-2026 14_59_50 (1).png"></div>
+  <div class="slide"><img src="image1.jpg"></div>
+  <div class="slide"><img src="image.jpg"></div>
+  <div class="slide"><img src="image3.png"></div>
+  <div class="slide"><img src="image4.png"></div>
+  <div class="slide"><img src="image5.png"></div>
+  <div class="slide"><img src="image6.png"></div>
+</div>
+
+<div class="arrow left-arrow" onclick="prev()">❮</div>
+<div class="arrow right-arrow" onclick="next()">❯</div>
+
+
+
+</div>
+
+<div class="dots">
+  <span class="dot active" onclick="go(0)"></span>
+  <span class="dot" onclick="go(1)"></span>
+  <span class="dot" onclick="go(2)"></span>
+  <span class="dot" onclick="go(3)"></span>
+  <span class="dot" onclick="go(4)"></span>
+  <span class="dot" onclick="go(5)"></span>
+  <span class="dot" onclick="go(6)"></span>
+  <span class="dot" onclick="go(7)"></span>
+</div>
+
+<script>
+let index = 0;
+let slides = document.getElementById("slides");
+let dots = document.getElementsByClassName("dot");
+let totalSlides = document.querySelectorAll(".slide").length;
+
+function showSlide(i){
+  index = i;
+  slides.style.transform = "translateX(" + (-100 * index) + "%)";
+  
+  for(let d of dots) d.classList.remove("active");
+  if(dots[index]) dots[index].classList.add("active");
+}
+
+function next(){
+  index = (index + 1) % totalSlides;
+  showSlide(index);
+}
+
+function prev(){
+  index = (index - 1 + totalSlides) % totalSlides;
+  showSlide(index);
+}
+
+function go(i){
+  showSlide(i);
+}
+
+setInterval(next, 3000);
+</script>
+         
+
+
+        
+    <br><br>
+
+
+    
+
+
+
+
+
+
+
+    <div class="interactive">
+        <br> <div style="font-size: 22px;"><b>Aastha! Still Looking for these</b></div>
+        <div class="all">
+            <img height="200px" src="https://i.pinimg.com/736x/3c/39/c1/3c39c1cf33dfe2292371c9126b9142f5.jpg">
+            <img height="200px" src="https://i.pinimg.com/1200x/1c/83/be/1c83beb4491fede7e4f9ed2940dadcfd.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/07/61/21/076121a8c5bf7e958afea6fbdf9f1027.jpg">
+            <img height="200px" src="https://i.pinimg.com/1200x/e6/54/3c/e6543ca6b2b8f5b03c5d03c294de9155.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/d3/b5/8d/d3b58d8e0309312a9575254804bf8187.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/c7/28/0d/c7280d0bec74c88a5b4d86e35fbe1d70.jpg">
+            <img height="200px" src="https://i.pinimg.com/1200x/f1/23/9e/f1239e8d83c354a384b016c49bc8cf90.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/3c/39/c1/3c39c1cf33dfe2292371c9126b9142f5.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/6d/13/33/6d133324209cac0e6a790e71afb2a20a.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/cb/3c/82/cb3c82ef7d3de18f745c497f64b8c52e.jpg">
+            <img height="200px" src="https://i.pinimg.com/1200x/41/02/f1/4102f1cb25f64792cba045f612e74353.jpg">
+            <img height="200px" src="https://i.pinimg.com/1200x/13/5a/a6/135aa6a1a496f13f45e7a846590b7b84.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/13/42/8c/13428cf45433af76abd0f3ff8909412f.jpg">
+            <img height="200px" src="https://i.pinimg.com/736x/d8/37/eb/d837ebd4708a7d1e5c6f6bdb89258912.jpg">
+        </div>
+
+    </div><br>
+
+
+    <!-- 🔥 RECENTLY ADDED SECTION -->
+<div class="recent-section">
+    <div class="section-header">Recently Added</div>
+
+    <div class="recent-grid" id="recentProducts">
+        <!-- Products will come here -->
+    </div>
+</div>
+
+<style>
+.recent-section {
+    padding: 20px;
+    background: #ffffff;
+}
+
+.section-header {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* GRID FIX (better alignment) */
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+/* CARD */
+.recent-card {
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.recent-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.recent-img-wrapper {
+    position: relative;
+}
+
+.recent-img-wrapper img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.recent-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #ff7f50;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 6px;
+}
+
+/* INFO */
+.recent-info {
+    padding: 10px;
+}
+
+.recent-name {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.recent-price {
+    color: #ff4500;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.recent-meta {
+    font-size: 12px;
+    color: gray;
+}
+
+.recent-seller {
+    font-size: 11px;
+    color: #777;
+
+}
+
+.recent-contact {
+    font-size: 12px;
+    color: #333;
+    margin-top: 5px;
+}
+</style><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="more-products-container">
+    <div class="product-grid2">
+        
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/6d/13/33/6d133324209cac0e6a790e71afb2a20a.jpg" alt="Paper-sheets">
+               
+            </div>
+            <div class="info-section">
+                <p class="product-name"><span><b>Sheets</b> For your assignments</span>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/1f/35/96/1f3596dd4e5eb8cd82d86a520f6f1549.jpg" alt="Paper Clips">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Walmet</b> To make your work easy</p>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/d8/37/eb/d837ebd4708a7d1e5c6f6bdb89258912.jpg" alt="Laptop-Bag">
+                <span class="badge orange-badge">#College</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Globos</b> Easy to carry your Laptop</p>
+                <p class="price-row"><span class="price">₹199</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+
+        <div class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/9b/2e/79/9b2e79964b270a2021b1dee9af8e882d.jpg" alt="Mouse">
+                <span class="ad-tag">AD</span>
+                <div class="rating-badge">4.4 ★ (65)</div>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Logi</b> Mouse in Black</p>
+                <p class="price-row"><span class="price">₹251</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="bluecontainer">
+    <div class="blue">
+
+        <a href="#" class="product-card">
+        <div class="blue-card">
+            <img src="https://i.pinimg.com/736x/cb/3c/82/cb3c82ef7d3de18f745c497f64b8c52e.jpg" alt="Exam-pad">
+        </div>
+        <div class="product-info">
+            <b class="brand-name">DOIT</b>
+            <p class="product-desc">Exam-pad for your semester-exams</p>
+            <div class="price-section">
+                <span class="discounted-price">₹99</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+    </a>
+
+
+
+        <a href="#" class="product-card">
+        <div class="blue-card">
+            <img src="https://i.pinimg.com/1200x/41/02/f1/4102f1cb25f64792cba045f612e74353.jpg" alt="Chalk">
+        </div>
+        <div class="product-info">
+            <b class="brand-name">INFIRAX</b>
+            <p class="product-desc">For black board</p>
+            <div class="price-section">
+                <span class="discounted-price">₹312</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+    </a>
+
+
+    <a href="#" class="product-card">
+        <div class="blue-card">
+            <img src="https://i.pinimg.com/1200x/aa/c4/e2/aac4e2de674c1f7af1bc433fa347dcc4.jpg" alt="Folder">
+        </div>
+        <div class="product-info">
+            <b class="brand-name">Document File</b>
+            <div class="price-section">
+                <span class="discounted-price">₹40</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+    </a>
+
+
+    <a href="#" class="product-card">
+        <div class="blue-card">
+            <img src="https://i.pinimg.com/1200x/17/10/73/171073b05393b671c88ebb8e2ceb7f68.jpg" alt="Sticky notes">
+        </div>
+        <div class="product-info">
+            <b class="brand-name">Sticky Notes</b>
+            <div class="price-section">
+                <span class="discounted-price">₹120</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+    </a>
+
+
+        
+        <a href="#" class="product-card">
+        <div class="blue-card">
+            <img src="https://i.pinimg.com/736x/0d/8e/c4/0d8ec4e92713a0df8cf8af4934799013.jpg" alt="Notebook">
+        </div>
+        <div class="product-info">
+            <b class="brand-name">Drawing Compass</b>
+            <div class="price-section">
+                <span class="discounted-price">₹70</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </div>
+        </a>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+    
+
+
+
+
+<div class="suggested-section">
+    <div class="section-header">Suggested For You</div>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/da/58/53/da585325b2283caf371f69ceae6dc0ca.jpg" alt="p.x.5 Women">
+            <p class="brand-name">Calculator</p>
+            <p class="price-container">
+                <span class="price">₹149</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/8b/1f/51/8b1f51f8fa6f9598220a0e2f47393680.jpg" alt="Leriya Fashion">
+            <p class="brand-name">Shoes</p>
+            <p class="price-container">
+                <span class="price">₹358</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/91/e1/c8/91e1c8758771c9f81d4a8ef63559a473.jpg" alt="p.x.5 Women">
+            <p class="brand-name">Vaseline</p>
+            <p class="price-container">
+                <span class="price">₹349</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/d7/09/d6/d709d605d79dc9cd176181d435624678.jpg" alt="Leriya Fashion">
+            <p class="brand-name">Bucket</p>
+            <p class="price-container">
+                <span class="price">₹558</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/ea/c9/8c/eac98c290374d7f3b4e9e5b83db8ee9d.jpg" alt="p.x.5 Women">
+            <p class="brand-name">Chakali</p>
+            <p class="price-container">
+                <span class="price">₹49</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/13/5a/a6/135aa6a1a496f13f45e7a846590b7b84.jpg" alt="Leriya Fashion">
+            <p class="brand-name">Carry Bag</p>
+            <p class="price-container">
+                <span class="price">₹158</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/13/42/8c/13428cf45433af76abd0f3ff8909412f.jpg" alt="Leriya Fashion">
+            <p class="brand-name">Earbuds</p>
+            <p class="price-container">
+                <span class="price">₹58</span>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </p>
+        </div>
+
+    </div>
+</div><br><br> 
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="best-quality-container">
+    <div class="yellow-header">
+        <div class="header-text" style="font-size: 20px;">Best  Quality</div>
+        <div class="arrow-icon">➔</div>
+    </div>
+    
+    <div class="product-shelf">
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/76/27/a7/7627a7d9e5b98078c8947ae70be50cdc.jpg" alt="knife">
+            </div>
+            <p class="product-title">Knife</p>
+            <p class="price-info">₹558</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Top Picks</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/e6/d0/f1/e6d0f139246aaaa36de0c3b25e27a747.jpg" alt="Maggie">
+            </div>
+            <p class="product-title">Maggie</p>
+            <p class="price-info">₹19</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Specials</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/d4/df/01/d4df016aef3356c541b2e175f6d18eaa.jpg" alt="plate">
+            </div>
+            <p class="product-title">Plate</p>
+            <p class="price-info">₹49</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Most-loved</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/58/82/48/58824848008df7a6b94228274944a005.jpg" alt="box">
+            </div>
+            <p class="product-title">Geometry-products</p>
+            <p class="price-info">₹59</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Top Picks</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/6e/9f/d5/6e9fd558951704689dc8bff3ccafa6de.jpg" alt="bottel">
+            </div>
+            <p class="product-title">Bottel in sky-blue</p>
+            <p class="price-info">₹118</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Top Picks</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/e7/c1/9f/e7c19f9c6562e2346a8e1451860ef89a.jpg" alt="Scale">
+            </div>
+            <p class="product-title">Ruler</p>
+            <p class="price-info">₹18</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Top Picks</p>
+        </a>
+
+        <a href="your-buy-link-here" class="shelf-item">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/1200x/b5/c0/11/b5c0115c9faffcb941218bd32206b6c1.jpg" alt="Key-chain">
+            </div>
+            <p class="product-title">      Key-chain</p>
+            <p class="price-info">₹19</p>
+            <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            <p class="product-tag">Top Picks</p>
+        </a>
+
+    </div>
+</div><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="more-products-container">
+    <div class="main-header">More products for you</div>
+
+    <div class="product-grid2">
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/10/85/35/108535967bbdef66923c2f60b8ae8c37.jpg" alt="Calculator">
+                <span class="badge grey-badge">New Arrival</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Calculator</b></p>
+                <p class="price-row"><span class="price">₹199</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/25/8e/74/258e74ae56305c4d45fab001aadcbfdd.jpg" alt="Notepads">
+                <span class="badge orange-badge">#WideLeg</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Notebooks</b></p>
+                <p class="price-row"><span class="price">₹137</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/ee/7f/46/ee7f466bd0a7afc92fb373366e97f6f4.jpg" alt="Study Tabel">
+                <span class="ad-tag">AD</span>
+                <div class="rating-badge">4.4 ★ (65)</div>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Study Tabel</b></p>
+                <p class="price-row"><span class="price">₹251</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/6d/13/33/6d133324209cac0e6a790e71afb2a20a.jpg" alt="Paper-sheets">
+                <span class="badge grey-badge"></span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Paper Sheets</b></p>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link-1" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/09/1e/2d/091e2d95cd961d7d4c03a96f973b9f98.jpg" alt="Phone-cover">
+                <span class="badge grey-badge"></span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Phone cover</b></p>
+                <p class="price-row"><span class="price">₹304</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/ab/63/1f/ab631f753e64a563e77926a5a400b555.jpg" alt="Pens">
+                <span class="badge orange-badge">#Useful</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Pens</b></p>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/0b/04/15/0b041530d9932633b9e1af9ad55fb4fd.jpg" alt="Nail Paint">
+                <span class="badge orange-badge">#Essentials</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Nail Paint</b></p>
+                <p class="price-row"><span class="price">₹150</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/ed/50/a7/ed50a7e476f0bec6ca9c886baadb9c07.jpg" alt="Plastic Box">
+                <span class="ad-tag">AD</span>
+                <div class="rating-badge">4.4 ★ (65)</div>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Plastic Box</b></p>
+                <p class="price-row"><span class="price">₹251</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/85/12/f3/8512f3447c237a33e445a54b5d008720.jpg" alt="Pencils">
+                <span class="badge grey-badge">New Arrival</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Pencils</b></p>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/f4/82/20/f4822045cb95af874b6dd06496b97b64.jpg" alt="Candels">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Candels</b></p>
+                <p class="price-row"><span class="price">₹137</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/e6/2f/e6/e62fe6c0853f5810b31350c7d5ae7ea2.jpg" alt="Balloons">
+                <span class="badge orange-badge">#Decoration</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Ballons</b></p>
+                <p class="price-row"><span class="price">₹101</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/3a/55/71/3a557118b3d81aab842e7188f8bf47b7.jpg" alt="Bottel">
+                <span class="ad-tag">AD</span>
+                <div class="rating-badge">4.4 ★ (65)</div>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Bottel</b></p>
+                <p class="price-row"><span class="price">₹251</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/70/4d/c1/704dc1fe2d2cb3feb532aa5e9a7db462.jpg" alt="Highlighter">
+                <span class="badge orange-badge">#Essentials</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Badminton</b></p>
+                <p class="price-row"><span class="price">₹99</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/4b/23/84/4b23848892649e9da515e824095aa437.jpg" alt="Mouse">
+                <span class="ad-tag">AD</span>
+                <div class="rating-badge">4.4 ★ (65)</div>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Mouse</b></p>
+                <p class="price-row"><span class="price">₹251</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/3d/67/7f/3d677fc4265375eab0562ff6dd2a2f3a.jpg" alt="Storage-Cart">
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Storage Cart</b></p>
+                <p class="price-row"><span class="price">₹999</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+        <a href="buy-link" class="product-card2">
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/736x/d8/37/eb/d837ebd4708a7d1e5c6f6bdb89258912.jpg" alt="Laptop-Bag">
+                <span class="badge orange-badge">#College</span>
+            </div>
+            <div class="info-section">
+                <p class="product-name"><b>Laptop Bag</b></p>
+                <p class="price-row"><span class="price">₹199</span></p>
+                <button class="add-btn" onclick="event.stopPropagation()">🛒</button>
+            </div>
+        </a>
+
+    </div>
+</div><br>
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="main-footer" style="background-color: #f1f3f6;">
+        <div class="footer-container">
+            
+            <div class="footer-col">
+                <span><b>About:</b></span>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Stories</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Corporate Information</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <span><b>Help:</b></span>
+                <ul>
+                    <li><a href="#">Payments</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Cancellation & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <span><b>Consumer Policy:</b></span>
+                <ul>
+                    <li><a href="#">Cancellation & Returns</a></li>
+                    <li><a href="#">Terms Of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+
+            <div class="vertical-divider"></div>
+
+            <div class="footer-col address-col">
+                <span><b>Mail Us:</b></span><br>
+                <p><br>aastha.250101005@iiitbh.ac.in<br>
+                bhavya.250101049@iiitbh.ac.in<br>
+                ekta.250101061@iiitbh.ac.in<br>
+                govind.250101063@iiitbh.ac.in<br>
+                soni.250101151@iiitbh.ac.in<br>
+                Bihar, India</p>
+            </div>   
+
+
+            <div class="footer-col address-col">
+                <span><b>Address:</b></span>
+                <p><br>CampusMarketplace internet limited,<br>
+                IIIT Bhagapur,<br>
+                Sabour Road, Bhagalpur,<br>
+                Bihar,India<br>
+            </div>
+
+            
+            
+
+            
+        </div>
+    </footer>
+<script src="Main.js"></script>
+
+</body>
+</html>
