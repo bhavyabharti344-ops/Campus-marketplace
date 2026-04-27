@@ -8,14 +8,12 @@ document.getElementById("signinBtn").addEventListener("click", function () {
         return;
     }
 
-    
     if (email === "test@gmail.com" && password === "1234") {
         alert("Login Successful ✅");
-
         localStorage.setItem("isLoggedIn", "true");
-
-        window.location.href = "home.html";
+        window.location.href = "./main/index.html";
     } else {
         alert("Invalid Email or Password ❌");
     }
+
 });
